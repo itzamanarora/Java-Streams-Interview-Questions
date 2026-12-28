@@ -16,12 +16,6 @@ public class FindTheFirstNonRepeatedCharacter {
                                 Collectors.counting()
                         ));
 
-//        Character ans = value.chars()
-//                .mapToObj(c -> (char) c)
-//                .filter(x -> map.get(x) == 1)
-//                .findFirst()
-//                .orElseThrow(() -> new IllegalArgumentException("No non-repeated elements found in the String."));
-
         Character ans = map.entrySet().stream()
                 .filter(entry -> entry.getValue() == 1)
                 .map(Map.Entry::getKey)

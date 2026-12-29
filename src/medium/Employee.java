@@ -1,10 +1,13 @@
 package medium;
 
+import java.util.List;
+
 public class Employee {
     private int id;
     private String name;
     private String department;
     private double salary;
+    private List<String> skills;
 
     public double getSalary() {
         return salary;
@@ -38,10 +41,19 @@ public class Employee {
         this.department = department;
     }
 
-    public Employee(int id, String name, String department, double salary) {
+    public List<String> getSkills() {
+        return skills;
+    }
+
+    public void setSkills(List<String> skills) {
+        this.skills = skills;
+    }
+
+    public Employee(int id, String name, String department, double salary, List<String> skills) {
         this.id = id;
         this.name = name;
         this.department = department;
         this.salary = salary;
+        this.skills = skills;
     }
 }

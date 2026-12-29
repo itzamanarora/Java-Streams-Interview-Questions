@@ -58,17 +58,27 @@ public class DummyData {
     );
 
     List<Employee> employees = Arrays.asList(
-            new Employee(1, "Aman", "IT", 45000),
-            new Employee(2, "Rahul", "HR", 35000),
-            new Employee(3, "Suhani", "IT", 60000),
-            new Employee(4, "Priya", "Finance", 50000),
-            new Employee(5, "Karan", "HR", 40000),
-            new Employee(6, "Neha", "IT", 55000),
-            new Employee(7, "Vishal", "Finance", 65000),
-            new Employee(8, "Rohit", "Sales", 30000),
-            new Employee(9, "Sneha", "Sales", 45000),
-            new Employee(10, "Ankit", "Finance", 55000),
-            new Employee(11, "Pooja", "HR", 42000),
-            new Employee(12, "Arjun", "IT", 70000)
+            new Employee(1, "Aman", "IT", 45000,
+                    Arrays.asList("Java", "Spring Boot", "MySQL")),
+
+            new Employee(2, "Rahul", "IT", 50000,
+                    Arrays.asList("Java", "Docker", "Kafka", "Spring Boot")),
+
+            new Employee(3, "Suhani", "HR", 35000,
+                    Arrays.asList("Excel", "Communication", "Recruitment")),
+
+            new Employee(4, "Priya", "IT", 60000,
+                    Arrays.asList("Python", "Java", "Spring Boot")),
+
+            new Employee(5, "Karan", "Finance", 40000,
+                    Arrays.asList("Excel", "SQL", "Power BI")),
+
+            new Employee(6, "Neha", "IT", 55000,
+                    Arrays.asList("Java", "Kafka", "AWS")),
+
+            new Employee(7, "Rohit", "IT", 65000,
+                         Arrays.asList("Java", "AWS")),
+            new Employee(7, "Rohit", "IT", 10000,
+                    Arrays.asList("Java", "AWS"))
     );
 }

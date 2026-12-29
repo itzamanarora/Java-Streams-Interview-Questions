@@ -7,6 +7,7 @@ public class Employee {
     private String name;
     private String department;
     private double salary;
+    private int age;
     private List<String> skills;
 
     public double getSalary() {
@@ -49,11 +50,20 @@ public class Employee {
         this.skills = skills;
     }
 
-    public Employee(int id, String name, String department, double salary, List<String> skills) {
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public Employee(int id, String name, String department, double salary, List<String> skills, int age) {
         this.id = id;
         this.name = name;
         this.department = department;
         this.salary = salary;
         this.skills = skills;
+        this.age = age;
     }
 }
